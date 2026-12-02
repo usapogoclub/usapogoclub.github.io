@@ -1,0 +1,13 @@
+:root{--bg:#f7f5fb;--surface:#fff;--ink:#241b35;--muted:#70677f;--brand:#48236e;--brand2:#7042a0;--sky:#8fd4f4;--gold:#f1bd59;--line:#e8e1f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.72}
+a{color:inherit}.site-header{background:linear-gradient(120deg,#351451,#69409a);color:#fff;box-shadow:0 5px 18px #35145125}
+.header-inner{max-width:1120px;margin:auto;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font-size:21px;font-weight:800;letter-spacing:.2px;text-decoration:none}.nav-actions{display:flex;gap:11px;flex-wrap:wrap}
+.nav-btn{display:inline-block;text-decoration:none;padding:9px 18px;border-radius:10px;font-weight:800;background:var(--sky);color:#20223a;box-shadow:0 3px 0 #5aa8cb;transition:.2s}
+.nav-btn.secondary{background:var(--gold);color:#35230b;box-shadow:0 3px 0 #c68d2e}.nav-btn:hover{transform:translateY(-2px)}
+.container{width:min(100% - 36px,1000px);margin:34px auto}.hero,.content-card{background:var(--surface);border:1px solid var(--line);border-radius:17px;box-shadow:0 8px 28px #241b350b}
+.hero{padding:34px;margin-bottom:24px;background:linear-gradient(135deg,#fff,#f1eafa)}h1{font-size:clamp(27px,4vw,39px);line-height:1.22;margin:0 0 14px;color:#48236e}h2{color:#56317d;margin-top:28px;font-size:22px}p{margin:12px 0;color:#4d455a}.eyebrow{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1.4px;color:#94651a}
+.content-card{padding:28px;margin-bottom:22px}.note{padding:15px 18px;background:#fff8e9;border-left:4px solid var(--gold);border-radius:8px;color:#59431d}
+.breadcrumb{font-size:13px;color:var(--muted);margin-bottom:16px}.breadcrumb a{color:#69409a;text-decoration:none}
+footer{margin-top:48px;background:#351451;color:#e9def4;padding:24px;text-align:center;font-size:14px}
+@media(max-width:600px){.header-inner{align-items:flex-start}.brand{font-size:18px}.hero,.content-card{padding:22px}.container{margin:22px auto}}

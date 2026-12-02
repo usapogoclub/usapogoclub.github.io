@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pogoclub.github.io/sitemap.xml
