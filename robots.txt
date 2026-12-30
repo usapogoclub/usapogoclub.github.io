@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://usapogoclub.github.io/sitemap.xml
